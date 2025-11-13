@@ -1,0 +1,58 @@
+/* --- CSS STYLING --- */
+body {
+    /* Latar belakang gelap kebiruan seperti di video */
+    background-color: #1a2a38;
+    background-image: linear-gradient(180deg, #1a2a38 0%, #1e4d73 100%);
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    text-align: center;
+    overflow: hidden; /* Menyembunyikan lingkaran/overlay di video */
+    cursor: pointer; /* Menandakan area bisa diklik */
+}
+
+.container {
+    padding: 20px;
+    max-width: 90%;
+}
+
+/* Style Ikon Panda di tengah */
+.panda-icon {
+    font-size: 8em; /* Ukuran besar untuk emoji */
+    width: 150px;
+    height: 150px;
+    line-height: 150px; /* Menengahkan emoji secara vertikal */
+    margin: 0 auto 30px auto;
+    border-radius: 50%; /* Bentuk lingkaran */
+    background-color: white;
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.4); /* Lingkaran luar putih */
+    animation: pulse 1s infinite alternate; /* Animasi sederhana seperti di video */
+    transition: transform 0.2s;
+}
+
+h1 {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    transition: opacity 0.3s ease; /* Transisi agar pesan tidak langsung berubah */
+}
+
+p {
+    font-size: 1em;
+    color: #ccc;
+}
+
+/* Animasi sederhana untuk ikon */
+@keyframes pulse {
+    from {
+        box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.4);
+    }
+    to {
+        box-shadow: 0 0 0 15px rgba(255, 255, 255, 0.7);
+    }
+}
